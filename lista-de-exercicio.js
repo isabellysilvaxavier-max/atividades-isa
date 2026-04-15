@@ -30,3 +30,41 @@ for (let i=1; 1<=10; i++){
         for (let i=1; i<=15; i= i +2){
             console.log(i);
         }
+
+
+
+
+        //----------- atividades com if---------
+           
+
+        //8: verifique se o numero 15 e positivo e exiba uma mensagem
+        let numero =15;
+        if(numero >0);{
+        console.log(`${numero} e´ positivo`);
+    }else{
+console.log(`${numero} e negativo`);
+    }
+
+    //9: verifique se uma pessoa com 17 anos e maior de idade 
+    let idade=17;
+    if(idade >=18){
+    console.log("maior de idade");
+    }else{
+    console.log("menor de idade");
+}
+
+//10: verifique  se a nota 7.5 e suficiente para aprovaçao(meia)6
+let nota= 7.5;
+if(nota>=6){
+    console.log("aprovado");
+}else{
+    console.log("reprovado");
+}
+
+//11: verifique e onumero 8 e maior  que 10
+let num= 8
+if(num>=10){
+    console.log("maior");
+}else{
+    console.log("menor")
+};
